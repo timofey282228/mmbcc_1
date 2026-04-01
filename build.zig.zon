@@ -1,0 +1,12 @@
+.{
+    .name = .mmbcc_1,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+    .fingerprint = 0x2f6aa6c74579a2ca,
+}
